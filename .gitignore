@@ -1,0 +1,20 @@
+# Environment & Secrets
+.env
+.env.local
+.env.production
+
+# Uploaded user/turf media (keep directory placeholder)
+uploads/*
+!uploads/.htaccess
+!uploads/.gitkeep
+
+# Logs & OS files
+logs/
+*.log
+.DS_Store
+Thumbs.db
+
+# Root scratch uploads
+/424a17359ec7bbbd0925f13b6f52a045.jpg
+/684f54fe669f24f6f81406ef38376fc5.jpg
+/be0e7114c3432588abc15d4aaa54de79.jpg
